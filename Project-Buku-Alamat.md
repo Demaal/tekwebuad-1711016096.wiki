@@ -25,10 +25,13 @@ Saya akan membuat project baru dengan menggunakan template angular dengan nama B
 ![9](https://user-images.githubusercontent.com/62334243/81412159-a5f54980-916d-11ea-8750-018f3378908b.png)
 
 9.Selanjutnya tambahkan komponen card,list, dan icon pada app.module.ts.
+![10](https://user-images.githubusercontent.com/62334243/81412293-d9d06f00-916d-11ea-9e1a-853aaf8a9764.png)
 
 10.Kemudian Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets, jika gambar tidak muncul tambahkan gambar terlebih dahulu pada folder assets atau menambahkan “/” dibagian depan “…assets/avatar.png" alt="...">
+![11](https://user-images.githubusercontent.com/62334243/81412301-db9a3280-916d-11ea-8a9b-e00b541bac4d.png)
 
 11.Setelah itu tambahkan css baru pada app.component.css, css yang ditambahkan yaitu container yang nantinya akan digunakan untuk mengatur ukuran card.
+![12](https://user-images.githubusercontent.com/62334243/81412303-dd63f600-916d-11ea-958f-3b704ef20be2.png)
 
 12.Selanjutnya membuat list menu, list menu merupakan komponen material desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan kita buat adalah DETAIL, EDIT, dan DELETE. Pertama kita import komponen yang diperlukan pada app.module.ts.
 
