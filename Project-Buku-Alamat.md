@@ -9,15 +9,20 @@ Saya akan membuat project baru dengan menggunakan template angular dengan nama B
 
 3.kemudian buka project buku-alamat dengan menggunakan reading code, disini saya menggunakan Sublime Text gambar dibawah adalah project yang akan kita buat dengan template bawaan Angular. angular
 
-4.lalu pasang template, material template bisa dapatkan pada link berikut http://material.angular.io. kemudian masuk kedalam cmd/buku-alamat, pastikan sudah sudah mengarah pada folder project Angular yang sebelumnya yang sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl + C untuk menghentikan server Angular yang berjalan, tunggu prosesnya sampai selesai. 4
+4.lalu pasang template, material template bisa dapatkan pada link berikut http://material.angular.io. kemudian masuk kedalam cmd/buku-alamat, pastikan sudah sudah mengarah pada folder project Angular yang sebelumnya yang sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl + C untuk menghentikan server Angular yang berjalan, tunggu prosesnya sampai selesai.
+![5](https://user-images.githubusercontent.com/62334243/81411815-18195e80-916d-11ea-9e72-18f5e6f2f24e.png)
 
 5.Kemudian terapkan template tersebut kedalam project yang yang dibuat, dengan mengimport komponen material kedalam module app.module.ts.
+![6](https://user-images.githubusercontent.com/62334243/81411906-397a4a80-916d-11ea-9cb7-2c9c39cf8950.png)
 
-6.jalankan web browser dan hasilnya seperti dibawah ini.
+6.jalankan pada web browser
+![7](https://user-images.githubusercontent.com/62334243/81412108-8eb65c00-916d-11ea-83c0-58d58dae8010.png)
 
 7.Setelah itu membuat tampilan UI. Komponen yang digunakan adalah material desain. Pertama kita akan membuat toolbar, tambahkan css .spacer pada app.component.css.
+![8](https://user-images.githubusercontent.com/62334243/81412152-a1c92c00-916d-11ea-9b3b-0a338641c2db.png)
 
 8.Tambahkan button "Tambah Alamat" pada app.component.html didalam toolbar yang dibuat.
+![9](https://user-images.githubusercontent.com/62334243/81412159-a5f54980-916d-11ea-8750-018f3378908b.png)
 
 9.Selanjutnya tambahkan komponen card,list, dan icon pada app.module.ts.
 
